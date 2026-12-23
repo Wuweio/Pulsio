@@ -1,4 +1,4 @@
-# Pulsio · BLE 心率广播监测 + 悬浮窗与全屏沉浸式显示
+# Pulsio · BLE 心率广播监测 + 悬浮窗与全屏显示
 
 Pulsio 是一款 Android 蓝牙心率广播监测应用，基于 **Kotlin** 与 **Jetpack Compose** 构建。连接支持标准 BLE 心率协议的心率带、手表等设备后，即可在应用内、桌面悬浮窗、通知栏与全屏模式中实时查看心率，并录制保存每一次监测会话与心率曲线。作者：[Wuweio](https://github.com/Wuweio)。
 
